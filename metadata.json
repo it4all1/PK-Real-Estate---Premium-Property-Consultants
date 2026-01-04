@@ -1,0 +1,7 @@
+{
+  "name": "PK Real Estate - Premium Property Consultants",
+  "description": "The official web portal for PK Real Estate, authorized Faisal Town Group consultants. Specializing in high-value property buying and selling in Islamabad and Rawalpindi.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
